@@ -1,6 +1,6 @@
 # 🔥 Kurupira — NASA Space Apps Challenge 2026
 
-**Hello, Earthlings! 👽🌎**
+**Hello, Earthlings!!! 👽🌎**
 
 Welcome to our territory of world-changing ideas, caffeine-powered coding sessions, and satellite-powered fire intelligence.
 
