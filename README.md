@@ -1,4 +1,4 @@
-# 🔥 Kurupira — NASA Space Apps Challenge 2026
+# 🔥 Kurupira - NASA Space Apps Challenge 2026
 
 **Hello, Earthlings!!! 👽🌎**
 
@@ -28,7 +28,7 @@ Built for emergency responders, firefighters, scientists, and land managers.
 - Nikolas
 - Letícia
 - Melody: pitch and presentation
-- Gleiciane: pitch and presentation
+- Gleiciane: Pitch and presentation
 
 ## 🛠️ How we built it
 
